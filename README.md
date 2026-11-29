@@ -4,6 +4,11 @@
 
 ---
 
+- **Name:** Tanishka Dhiranan
+- **Roll Number:** 2601730441
+- **Section:** H
+- **Course:** B.Tech CSE (AI & ML)
+- **University:** K.R. Mangalam University
 ## About Me
 
 I am a first-year B.Tech Computer Science student specialising in Artificial Intelligence and Machine Learning. I am interested in software development, programming and exploring new technologies.
