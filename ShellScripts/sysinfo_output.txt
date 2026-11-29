@@ -2,21 +2,21 @@
        SYSTEM INFORMATION
 ==================================
 Student Name: Tanishka
-Date: Sun Nov 29 11:28:06 UTC 2026
+Roll Number: 2601730441
+Date: Sun Nov 29 12:07:11 UTC 2026
 
 CPU INFORMATION:
 Model name:                              AMD Ryzen 7 7445HS w/ Radeon 740M Graphics
 CPU Cores: 12
 
 MEMORY INFORMATION:
-               total        used        free      shared  buff/cache   available
-Mem:           7.4Gi       585Mi       6.7Gi       4.2Mi       259Mi       6.8Gi
-Swap:          2.0Gi          0B       2.0Gi
+Total Memory: 7.4Gi
+Used Memory: 577Mi
 
 TOP 3 PROCESSES BY CPU USAGE:
 USER         PID %CPU %MEM    VSZ   RSS TTY      STAT START   TIME COMMAND
-root          90  0.0  0.1  34832 12140 ?        Ss   09:49   0:04 /usr/lib/systemd/systemd-udevd
-root           7  0.0  0.0   5292  2924 hvc0     Sl+  09:49   0:03 plan9 --control-socket 7 --log-level 4 --server-fd 8 --pipe-fd 10 --log-truncate
-root        1884  0.0  0.2 1866288 15596 ?       Ssl  11:23   0:00 /usr/libexec/wsl-pro-service
+tanishk+    2766 16.6  0.0   6268  3852 pts/0    S+   12:07   0:00 -bash
+root           7  0.0  0.0   5292  2924 hvc0     Sl+  09:49   0:06 plan9 --control-socket 7 --log-level 4 --server-fd 8 --pipe-fd 10 --log-truncate
+root          90  0.0  0.1  34832 12140 ?        Ss   09:49   0:05 /usr/lib/systemd/systemd-udevd
 
 Report generated successfully.
