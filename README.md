@@ -45,3 +45,4 @@ See [PROGRESS.md](./PROGRESS.md) for my coding progress.
 
 - GitHub: https://github.com/tanishka8009
 
+- LinkedIn: [View my LinkedIn Profile](https://www.linkedin.com/in/tanishka-dhiranan-10a78b3b5/)
