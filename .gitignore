@@ -1,0 +1,11 @@
+# Temporary editor files
+*.save
+*.tmp
+*~
+
+# Log files
+*.log
+
+# System files
+.DS_Store
+Thumbs.db
