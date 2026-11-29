@@ -1,0 +1,67 @@
+COMMAND-  ls ls -la ~
+total 100
+drwxr-x--- 11 tanishka2780 tanishka2780  4096 Nov 29 08:23 .
+drwxr-xr-x  3 root         root          4096 Oct  7 06:04 ..
+-rw-------  1 tanishka2780 tanishka2780 15053 Nov 29 09:52 .bash_history
+-rw-r--r--  1 tanishka2780 tanishka2780   220 Oct  7 06:04 .bash_logout
+-rw-r--r--  1 tanishka2780 tanishka2780  3771 Oct  7 06:04 .bashrc
+drwxr-x---  4 tanishka2780 tanishka2780  4096 Oct  7 06:05 .cache
+drwxr-x---  4 tanishka2780 tanishka2780  4096 Oct 31 15:48 .config
+-rw-r--r--  1 tanishka2780 tanishka2780    85 Nov 11 13:24 .gitconfig
+drwxr-xr-x  2 tanishka2780 tanishka2780  4096 Oct  7 06:05 .landscape
+-rw-------  1 tanishka2780 tanishka2780    20 Nov 11 15:03 .lesshst
+drwx------  3 tanishka2780 tanishka2780  4096 Oct 31 16:02 .local
+-rw-r--r--  1 tanishka2780 tanishka2780     0 Nov 29 08:18 .motd_shown
+-rw-r--r--  1 tanishka2780 tanishka2780   807 Oct  7 06:04 .profile
+drwxr-xr-x  3 tanishka2780 tanishka2780  4096 Nov 29 08:23 StudentMarksManagement
+-rw-r--r--  1 tanishka2780 tanishka2780   198 Nov  2 06:14 attendance.sh
+drwxr-xr-x  2 tanishka2780 tanishka2780  4096 Oct 31 16:14 cse103_backups
+drwxr-xr-x  4 tanishka2780 tanishka2780  4096 Nov 11 13:26 cse103_lab
+drwxr-xr-x  8 tanishka2780 tanishka2780  4096 Nov 29 10:45 developer-portfolio
+drwxr-xr-x 10 tanishka2780 tanishka2780  4096 Oct  7 09:25 linux_practice
+-rw-r--r--  1 tanishka2780 tanishka2780    86 Nov  2 06:12 marks.sh
+-rw-------  1 tanishka2780 tanishka2780   112 Nov  2 06:07 number.sh.save
+-rwxr-xr-x  1 tanishka2780 tanishka2780    65 Nov  2 05:44 script.sh
+-rw-r--r--  1 tanishka2780 tanishka2780    28 Nov  2 06:08 variable.sh
+
+ COMMAND- ps aux | head -10
+USER         PID %CPU %MEM    VSZ   RSS TTY      STAT START   TIME COMMAND
+root           1  0.0  0.2  24152 15500 ?        Ss   09:49   0:00 /sbin/init
+root           2  0.0  0.0   3820  2528 hvc0     Sl+  09:49   0:00 /init
+root           3  0.0  0.0   3680  2220 hvc0     S+   09:49   0:00 init-watcher
+root           7  0.0  0.0   5292  2920 hvc0     Sl+  09:49   0:02 plan9 --control-socket 7 --log-level 4 --server-fd 8 --pipe-fd 10 --log-truncate
+root          47  0.0  0.2  50652 20700 ?        S<s  09:49   0:00 /usr/lib/systemd/systemd-journald
+systemd+      67  0.0  0.1  22416 14444 ?        Ss   09:49   0:00 /usr/lib/systemd/systemd-resolved
+root          90  0.0  0.1  34832 12140 ?        Ss   09:49   0:03 /usr/lib/systemd/systemd-udevd
+root         111  0.0  0.0   2888  2016 ?        Ss   09:49   0:00 /bin/sh /usr/lib/systemd/scripts/chronyd-starter.sh -n -F 1
+root         112  0.0  0.0   4472  3132 ?        Ss   09:49   0:00 /usr/sbin/cron -f -P
+
+COMMAND- df -h
+Filesystem      Size  Used Avail Use% Mounted on
+none            3.7G     0  3.7G   0% /usr/lib/modules/6.18.58.1-microsoft-standard-WSL2
+/dev/sdb         97M   97M     0 100% /usr/src/linux-headers-6.18.58.1-microsoft-standard-WSL2
+none            3.7G  4.0K  3.7G   1% /mnt/wsl
+drivers         476G   98G  379G  21% /usr/lib/wsl/drivers
+/dev/sdd       1007G  1.4G  955G   1% /
+none            3.7G   64K  3.7G   1% /mnt/wslg
+none            3.7G     0  3.7G   0% /usr/lib/wsl/lib
+rootfs          3.7G  3.4M  3.7G   1% /init
+none            3.7G  536K  3.7G   1% /run
+none            3.7G     0  3.7G   0% /run/lock
+none            3.7G     0  3.7G   0% /run/shm
+none            3.7G  104K  3.7G   1% /mnt/wslg/versions.txt
+none            3.7G  104K  3.7G   1% /mnt/wslg/doc
+C:\             476G   98G  379G  21% /mnt/c
+none            1.0M     0  1.0M   0% /run/credentials/systemd-journald.service
+tmpfs           3.7G     0  3.7G   0% /tmp
+none            1.0M     0  1.0M   0% /run/credentials/systemd-resolved.service
+none            1.0M     0  1.0M   0% /run/credentials/getty@tty1.service
+tmpfs           756M   12K  756M   1% /run/user/1000
+
+4. COMMAND- free -h
+
+OUTPUT:
+               total        used        free      shared  buff/cache   available
+Mem:           7.4Gi       574Mi       6.7Gi       4.2Mi       259Mi       6.8Gi
+Swap:          2.0Gi          0B       2.0Gi
+
